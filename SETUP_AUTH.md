@@ -28,7 +28,7 @@ pip install Flask-Login pymongo bcrypt
 3. Get your connection string
 4. Update the MONGO_URI in app.py or set environment variable:
    ```bash
-   set MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/
+   set MONGO_URI=your_mongodb_connection_string_here
    ```
 
 ## 3. Run the Application
